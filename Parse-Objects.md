@@ -2,6 +2,8 @@
 ## Transaction:
 ### .amount (number) :
 The value of the Transaction in cents when the Transaction is for a user paying a business or a business donating money to a charity.
+### .currency_code (string) :
+The currency code e.g. EUR. For Sharepoint only Transactions the string SP should be used.
 ### .sharepoints (number) : 
 The amount of sharepoints for this Transaction. If this is a real money Transaction this value the result of amount * sharepointsPerEuro. If this is a donation of sharepoints to a charity this value will be the number of sharepoints donated.
 ### .transactionType (number) :
